@@ -12,7 +12,7 @@ export default function EventsPage() {
             alt="Background"
             fill
             priority
-            className="object-cover"
+            className="object-cover grayscale"
             />
         </div>
 

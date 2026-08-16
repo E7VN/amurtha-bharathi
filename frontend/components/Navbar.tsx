@@ -8,9 +8,10 @@ import { useTheme } from "@/components/ThemeProvider";
 
 const navLinks = [
   { href: "/", label: "Home" },
-  { href: "/events", label: "Events" },
   { href: "/initiatives", label: "Activities" },
   { href: "/leadership", label: "Leadership" },
+  { href: "/events", label: "Events" },
+  { href: "/news", label: "News" },
   { href: "/contact", label: "Contact" },
 ];
 

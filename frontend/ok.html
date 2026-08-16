@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>In the News | Amrutha Bharathi Foundation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&amp;family=Work+Sans:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@100..900&amp;family=Work+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e5e2e1",
+                        "inverse-on-surface": "#f4f0ef",
+                        "tertiary": "#000000",
+                        "outline": "#747878",
+                        "on-background": "#1c1b1b",
+                        "tertiary-fixed-dim": "#cac6c4",
+                        "inverse-surface": "#313030",
+                        "surface-container-low": "#f7f3f2",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#484645",
+                        "secondary-container": "#ffab69",
+                        "inverse-primary": "#c8c6c5",
+                        "on-secondary-fixed": "#2f1400",
+                        "on-surface": "#1c1b1b",
+                        "surface": "#fdf8f8",
+                        "surface-container-high": "#ebe7e6",
+                        "secondary": "#8e4e14",
+                        "on-secondary-fixed-variant": "#6f3800",
+                        "secondary-fixed": "#ffdcc4",
+                        "text-muted": "#666666",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#783d01",
+                        "surface-tint": "#5f5e5e",
+                        "surface-dim": "#ddd9d8",
+                        "primary-container": "#1c1b1b",
+                        "accent-gold": "#D48C45",
+                        "surface-container": "#f1edec",
+                        "on-tertiary-container": "#868382",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "background": "#fdf8f8",
+                        "primary": "#000000",
+                        "tertiary-container": "#1c1b1a",
+                        "primary-fixed": "#e5e2e1",
+                        "secondary-fixed-dim": "#ffb780",
+                        "border-subtle": "#E5E5E5",
+                        "outline-variant": "#c4c7c7",
+                        "on-primary-fixed-variant": "#474746",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#e6e2df",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#444748",
+                        "surface-ivory": "#FDFDFB",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#1c1b1b",
+                        "surface-bright": "#fdf8f8",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#1c1b1a",
+                        "on-primary-container": "#858383"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "stack-md": "24px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "stack-sm": "12px",
+                        "stack-lg": "48px",
+                        "container-max": "1280px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "caption": ["Work Sans"],
+                        "quote-body": ["Newsreader"],
+                        "label-overline": ["Work Sans"],
+                        "display-hero": ["Newsreader"],
+                        "headline-section": ["Newsreader"],
+                        "display-hero-mobile": ["Newsreader"],
+                        "body-main": ["Work Sans"],
+                        "navigation": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "caption": ["13px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                        "quote-body": ["20px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-overline": ["12px", {"lineHeight": "1.5", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                        "display-hero": ["56px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                        "headline-section": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "display-hero-mobile": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                        "body-main": ["17px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "navigation": ["15px", {"lineHeight": "1.0", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .newsprint-texture {
+            background-color: transparent;
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+        }
+        .clipping-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+        .clipping-hover:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .page-background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDA2v4NGoGKa_epPmMBmj0tbBy2sgR9gLxOaXIffU1-H8Bf-z1SROC2MklBdEjudKuCKsVn4FVKu4by1H9BFYPheM0oINgwjGW5KfvLGvbVUUs1m8ezomo2dLQXReGQu9p2wRBrd7ZL1RC59WPWmsS04z5iyrFYtO9H7DO7z2o5VzHa5nzItMGdZwIk7N2TqS5G1YJ-aYfKPBHm_k44e0F9ClLByNbhR9MHzBTVxaOfifIE7d3_AJGT');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            opacity: 0.08;
+            filter: grayscale(100%);
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-main selection:bg-accent-gold/30">
+<div class="page-background"></div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm dark:bg-inverse-surface/80 border-b border-outline/5">
+<div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<img alt="Amrutha Bharathi Foundation Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLsEX4sVPyWDL8CivjnXhMJI2mANP3-1d096S10UgIS31qZ67Y3Om1JYMt6ej2HNZ-13wN6xre09KZ8U87Cu3hRyFFwF9-yYv1rgEjhmjj9oOTbQ3WDXuH80z-vRL6DXfqiOnwHW3dJAGorNK_zqlVP0-k4nZS9qXWQPbQLW5_cONVAw-N3udhs2R499EyHjEgk7XwQe2DoSzDdUzNk76AAInt_0BkaLifbIOimTaztlEXxUJSnHCeBhvbc"/>
+<span class="hidden md:block font-headline-section text-[24px] text-primary dark:text-on-primary-fixed">Amrutha Bharathi Foundation</span>
+</div>
+<div class="hidden md:flex items-center space-x-8 font-navigation text-navigation">
+<a class="text-on-surface-variant hover:text-accent-gold transition-colors duration-300" href="#">Heritage</a>
+<a class="text-on-surface-variant hover:text-accent-gold transition-colors duration-300" href="#">Education</a>
+<a class="text-on-surface-variant hover:text-accent-gold transition-colors duration-300" href="#">Charity</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#">Archives</a>
+<a class="text-on-surface-variant hover:text-accent-gold transition-colors duration-300" href="#">About</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 border-[1.5px] border-primary hover:bg-transparent hover:text-primary transition-all duration-300 font-navigation text-navigation rounded-none">
+                Support Us
+            </button>
+</div>
+</nav>
+<main class="pt-24 min-h-screen newsprint-texture overflow-x-hidden relative bg-transparent">
+<!-- Header Section -->
+<header class="max-w-container-max mx-auto px-gutter mt-stack-lg text-center md:text-left">
+<div class="flex flex-col md:flex-row md:items-end justify-between border-b border-outline/20 pb-stack-sm mb-stack-lg">
+<div class="space-y-2">
+<p class="font-label-overline text-label-overline text-accent-gold uppercase">Media presence</p>
+<h1 class="font-headline-section text-[48px] md:text-[64px] text-primary leading-tight">In the News</h1>
+</div>
+<div class="mt-4 md:mt-0 flex items-center gap-4">
+<a class="font-navigation text-navigation text-accent-gold hover:text-primary transition-colors duration-300 border-b border-accent-gold/30 pb-0.5 mr-4" href="#">See All</a>
+<button class="p-2 border border-outline/30 rounded-full hover:bg-surface-container/50 transition-colors disabled:opacity-30" id="prevBtn">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="p-2 border border-outline/30 rounded-full hover:bg-surface-container/50 transition-colors disabled:opacity-30" id="nextBtn">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Carousel Section -->
+<section class="max-w-container-max mx-auto px-gutter mb-section-gap">
+<div class="flex gap-12 overflow-x-auto no-scrollbar py-12 px-4 -mx-4 snap-x snap-mandatory cursor-grab active:cursor-grabbing" id="carouselTrack">
+<!-- Article 1: Heritage -->
+<div class="flex-none w-[320px] md:w-[400px] snap-center">
+<div class="group relative bg-[#fffdfa]/95 p-4 clipping-shadow clipping-hover transition-all duration-500 transform rotate-[-1deg] origin-center border border-black/5">
+<div class="absolute inset-0 bg-gradient-to-br from-black/[0.02] to-transparent pointer-events-none"></div>
+<a class="block space-y-4" href="#">
+<div class="aspect-[3/4] overflow-hidden grayscale contrast-125 brightness-95 border border-black/10">
+<img alt="Heritage Initiative clipping" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsLtf17_EhD7gg77kGo6TQF3nk_IYYxmcuqLl1ytRF4gPOtlCvGUqLtM3hrN7Qt0rwed8c7on7-GslKWtS4NU5Z2fwt3hPcFt7LiY7aZJ2s8jBti0oAXc3EAyebbLdDRLyr__OVhRXPkFnexm3wvU1BUSyIjDYFtRA2WqVpFYXGp2x-HQsnUGApfYjWoZ_aRp5n6BJ-2jvDr0hiiNr9mD-HkA4idKGTuB3HTy8DERpRx8s39LYFrkcpWEs"/>
+</div>
+<div class="space-y-2 px-2 pb-2">
+<p class="font-label-overline text-[10px] text-text-muted">The Chronicle · Sep 2024</p>
+<h3 class="font-headline-section text-[22px] leading-snug group-hover:text-secondary transition-colors">Heritage Initiative: Preserving Ancient Wisdom</h3>
+<div class="w-12 h-[1px] bg-outline/30"></div>
+</div>
+</a>
+</div>
+</div>
+<!-- Article 2: Education -->
+<div class="flex-none w-[320px] md:w-[400px] snap-center">
+<div class="group relative bg-[#fffdfa]/95 p-4 clipping-shadow clipping-hover transition-all duration-500 transform rotate-[2deg] origin-center border border-black/5">
+<div class="absolute inset-0 bg-gradient-to-br from-black/[0.02] to-transparent pointer-events-none"></div>
+<a class="block space-y-4" href="#">
+<div class="aspect-[3/4] overflow-hidden grayscale contrast-125 brightness-95 border border-black/10">
+<img alt="Scholarships clipping" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLurzBUXT9rbJo3EbkznTeoE_EEdgTWQUoxOfAFDy3nHo11Xm4c6n6v6tBhhBXie7N3VSZP1EyaoiPYKmHTxvIq_wtA1kTUZtfFlbU-vdImix4RcoquIXvBEbMga6X9SA_BV2pzHwKfHWEB1si31pef7VKIU7PCSBfvs7XQ4wNI0tvt4aWA_Vl-OZB5lcgS9i4YtzJiWolEQBeZMXUx_eT4rqG3izGPCL0Ro-QGSi7-PCfnrIXQeSDapt_Q"/>
+</div>
+<div class="space-y-2 px-2 pb-2">
+<p class="font-label-overline text-[10px] text-text-muted">Education Times · Aug 2024</p>
+<h3 class="font-headline-section text-[22px] leading-snug group-hover:text-secondary transition-colors">Empowering Youth Through Scholarly Excellence</h3>
+<div class="w-12 h-[1px] bg-outline/30"></div>
+</div>
+</a>
+</div>
+</div>
+<!-- Article 3: Charity -->
+<div class="flex-none w-[320px] md:w-[400px] snap-center">
+<div class="group relative bg-[#fffdfa]/95 p-4 clipping-shadow clipping-hover transition-all duration-500 transform rotate-[-0.5deg] origin-center border border-black/5">
+<div class="absolute inset-0 bg-gradient-to-br from-black/[0.02] to-transparent pointer-events-none"></div>
+<a class="block space-y-4" href="#">
+<div class="aspect-[3/4] overflow-hidden grayscale contrast-125 brightness-95 border border-black/10">
+<img alt="Charity Drive clipping" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuKoTpOvBnfSNhvoufGQ1IG6zUS-MkTbCKc2W1cUgD8OGvSiVdxITjHI6mJm4Q1Li1IpWyLucCxRbBPxTnr_zNao7cNj56LGiHoPMirPw52rztRUVSyaYqbzvLeW-jtErUrTxB1daK4eJyWTlKo6GyOYkk9XA6ipxJg-VE12g1FlpIAs0JIXzB5KYQ7_8SEsDhyJmjw1f2jPzvELsQZbzE1w_MPEBVTwKKLv5ystptelK8MN5QM5wIjRss"/>
+</div>
+<div class="space-y-2 px-2 pb-2">
+<p class="font-label-overline text-[10px] text-text-muted">Civic Gazette · Oct 2024</p>
+<h3 class="font-headline-section text-[22px] leading-snug group-hover:text-secondary transition-colors">Charity Drive: Reaching the Remote Corridors</h3>
+<div class="w-12 h-[1px] bg-outline/30"></div>
+</div>
+</a>
+</div>
+</div>
+<!-- Article 4: Cultural Heritage Festival -->
+<div class="flex-none w-[320px] md:w-[400px] snap-center">
+<div class="group relative bg-[#fffdfa]/95 p-4 clipping-shadow clipping-hover transition-all duration-500 transform rotate-[1.5deg] origin-center border border-black/5">
+<div class="absolute inset-0 bg-gradient-to-br from-black/[0.02] to-transparent pointer-events-none"></div>
+<a class="block space-y-4" href="#">
+<div class="aspect-[3/4] overflow-hidden grayscale contrast-125 brightness-95 border border-black/10">
+<img alt="Cultural Festival clipping" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiXk1gLQ0_HI5uwM_iA4mcNwZ7YolkUh1ywhGAmD-tMyzZ_401RwMkh8RjFEGeDyQ-4vM_xF4Po8IKM33hrIRb-m9yfSTVyzPEklCwX3N89y8TWhPB4hv_FhJrmCC9BWOBplA1MJKe8v6Ui3_jpxMuTxy6KCxlpz5zakkP1rnnUGDVxjkqDmWvFtiNx_mE58GZqOzU9qAR27jad-U3aZLOy4qKZh12HCRYEq-NL8O-8Eed53joZ3DT"/>
+</div>
+<div class="space-y-2 px-2 pb-2">
+<p class="font-label-overline text-[10px] text-text-muted">Heritage Weekly · Nov 2024</p>
+<h3 class="font-headline-section text-[22px] leading-snug group-hover:text-secondary transition-colors">Cultural Heritage Festival: A Grand Success</h3>
+<div class="w-12 h-[1px] bg-outline/30"></div>
+</div>
+</a>
+</div>
+</div>
+<!-- Article 5: Digitalization Project -->
+<div class="flex-none w-[320px] md:w-[400px] snap-center">
+<div class="group relative bg-[#fffdfa]/95 p-4 clipping-shadow clipping-hover transition-all duration-500 transform rotate-[-2deg] origin-center border border-black/5">
+<div class="absolute inset-0 bg-gradient-to-br from-black/[0.02] to-transparent pointer-events-none"></div>
+<a class="block space-y-4" href="#">
+<div class="aspect-[3/4] overflow-hidden grayscale contrast-125 brightness-95 border border-black/10">
+<img alt="Digitalization Project clipping" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmDmCXzgOIypDpYYDUFkRm1U2VhJ55Y6ZoZF4kxwEkAE1AZ7DmrEMkWHdzzAuE0GzcG2JxVEy5Rn706xUHdpWpBoTZjW7aIWOZNzx9CzR6iKNdpsYxqp_hPIYAKSvW88Nn97mmz07IuQcM7FmSqPzfAukEog4fnCGXj3UiDaEqSCxeYDoKFmT_hJ90lbw8NLxYrR3BdLXHJ1t0gDxTuBTYxKpqX_sj6CPUFmNYwmxtj8AM7Ua_VgFz"/>
+</div>
+<div class="space-y-2 px-2 pb-2">
+<p class="font-label-overline text-[10px] text-text-muted">National Archives · Dec 2024</p>
+<h3 class="font-headline-section text-[22px] leading-snug group-hover:text-secondary transition-colors">Ancient Manuscripts Digitalization Project</h3>
+<div class="w-12 h-[1px] bg-outline/30"></div>
+</div>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="max-w-3xl mx-auto text-center px-gutter mb-section-gap">
+<div class="bg-surface-container-high/30 p-stack-lg rounded-xl backdrop-blur-sm border border-outline/10">
+<blockquote class="font-quote-body text-quote-body italic mb-stack-md text-on-surface-variant">
+                    "Journalism is the first rough draft of history. We are proud to see our mission reflected in the stories of today."
+                </blockquote>
+<p class="font-label-overline text-label-overline text-accent-gold">Founding Vision · 1982</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest/60 dark:bg-tertiary-container/60 backdrop-blur-sm">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter py-stack-md max-w-container-max mx-auto gap-stack-sm">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-label-overline text-label-overline text-accent-gold">AMRUTHA BHARATHI FOUNDATION</span>
+<p class="font-caption text-caption text-text-muted dark:text-surface-variant text-center md:text-left">
+                    © 2024 Amrutha Bharathi Foundation. Preserving wisdom for generations.
+                </p>
+</div>
+<div class="flex gap-6 font-caption text-caption text-text-muted dark:text-surface-variant">
+<a class="hover:text-primary dark:hover:text-on-primary-fixed transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary dark:hover:text-on-primary-fixed transition-colors" href="#">Annual Reports</a>
+<a class="hover:text-primary dark:hover:text-on-primary-fixed transition-colors" href="#">Contact Us</a>
+<a class="hover:text-primary dark:hover:text-on-primary-fixed transition-colors" href="#">Volunteer</a>
+</div>
+</div>
+</footer>
+<script>
+        const track = document.getElementById('carouselTrack');
+        const nextBtn = document.getElementById('nextBtn');
+        const prevBtn = document.getElementById('prevBtn');
+
+        const scrollAmount = 400;
+
+        nextBtn.addEventListener('click', () => {
+            track.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+        });
+
+        prevBtn.addEventListener('click', () => {
+            track.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+        });
+
+        // Basic check for buttons
+        track.addEventListener('scroll', () => {
+            prevBtn.disabled = track.scrollLeft <= 0;
+            nextBtn.disabled = track.scrollLeft >= (track.scrollWidth - track.clientWidth);
+        });
+
+        // Drag to scroll logic
+        let isDown = false;
+        let startX;
+        let scrollLeft;
+
+        track.addEventListener('mousedown', (e) => {
+            isDown = true;
+            startX = e.pageX - track.offsetLeft;
+            scrollLeft = track.scrollLeft;
+        });
+        track.addEventListener('mouseleave', () => {
+            isDown = false;
+        });
+        track.addEventListener('mouseup', () => {
+            isDown = false;
+        });
+        track.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+            const x = e.pageX - track.offsetLeft;
+            const walk = (x - startX) * 2;
+            track.scrollLeft = scrollLeft - walk;
+        });
+    </script>
+</body></html>
